@@ -1,0 +1,39 @@
+
+.nav{
+    height: 80px;
+    background-color: white;
+}
+.nav ul li{
+    font-size: 25px;
+}
+.name{
+    font-weight: bold;
+}
+.banner{
+    background-color: rgb(227 237 246);
+    width: 100%;
+    height: 450px;
+    /* position: relative; */
+}
+.bannerimg{
+    display: flex;
+    justify-content: end;
+}
+.bannertext{
+    width: 450px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    /* position: absolute;
+    bottom: 200px;
+    left: 5px;
+    font-size: 15px; */
+    margin-top: -300px;
+    margin-left: 10px;
+}
+.cardmain{
+    font-family: 'Times New Roman', Times, serif;
+    padding: 15px;
+}
+.cdiv{
+    background-color: rgb(231, 231, 231);
+    height:100px;
+}
